@@ -1,0 +1,1442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitWithArjun | Personal Fitness & 12-Week Transformation</title>
+<meta name="description" content="Personalised fitness and nutrition coaching with Arjun Malhotra in Mayur Vihar, Delhi.">
+<meta name="theme-color" content="#070D16">
+<meta name="robots" content="index, follow">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070D16'/%3E%3Cpath d='M15 14h35v9H25v8h22v9H25v10H15z' fill='%2375E6C3'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#070D16;
+--bg2:#0C1724;
+--panel:#142333;
+--green:#75E6C3;
+--mint:#B0FFE6;
+--white:#F3F1E8;
+--muted:#A5B1BC;
+--line:rgba(117,230,195,.18);
+--display:'Barlow Condensed',sans-serif;
+--body:'DM Sans',sans-serif;
+--tech:'Space Grotesk',sans-serif
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{background:var(--bg);color:var(--white);font-family:var(--body);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+img{width:100%;display:block}
+.container{width:min(1180px,90%);margin:auto}
+.section{padding:100px 0;position:relative}
+.eyebrow{font:700 10px var(--tech);letter-spacing:3px;color:var(--green);margin-bottom:18px}
+.heading{font:900 clamp(48px,7vw,82px)/.92 var(--display);text-transform:uppercase;margin-bottom:22px}
+.heading span{color:var(--green)}
+.desc{max-width:650px;color:var(--muted);font-size:14px;line-height:1.9}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+padding:16px 23px;
+background:var(--green);
+color:#06130F;
+border:1px solid var(--green);
+font:700 11px var(--tech);
+letter-spacing:1px;
+cursor:pointer;
+transition:.3s;
+clip-path:polygon(0 0,92% 0,100% 25%,100% 100%,8% 100%,0 75%)
+}
+.btn:hover{background:transparent;color:var(--green);transform:translateY(-3px);box-shadow:0 15px 35px #75e6c333}
+.btn.secondary{background:transparent;color:white;border-color:#ffffff50;clip-path:none}
+.btn.secondary:hover{color:var(--green);border-color:var(--green)}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.btn:focus-visible,button:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+
+.progress{height:3px;width:0;position:fixed;top:0;left:0;background:var(--green);z-index:999;box-shadow:0 0 15px var(--green)}
+.grid-bg{
+background-image:linear-gradient(#75e6c308 1px,transparent 1px),linear-gradient(90deg,#75e6c308 1px,transparent 1px);
+background-size:60px 60px
+}
+
+header{position:absolute;top:0;left:0;width:100%;z-index:100;padding:23px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:800 23px var(--tech);letter-spacing:-1px}
+.logo span{color:var(--green)}
+.nav-links{display:flex;gap:20px;align-items:center}
+.nav-links a{font:700 10px var(--tech);letter-spacing:1px;color:#d4e0e0;transition:.2s}
+.nav-links a:hover{color:var(--green)}
+.menu-toggle{display:none;background:none;border:0;color:white;font-size:26px;cursor:pointer}
+
+.hero{
+min-height:830px;
+display:flex;
+align-items:center;
+position:relative;
+isolation:isolate;
+overflow:hidden;
+padding:145px 0 90px;
+background:linear-gradient(90deg,#050b13 0%,#07111cf2 35%,#07111c60 100%),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2400&q=90') center/cover
+}
+.hero:before{
+content:"";position:absolute;inset:0;z-index:-1;
+background:radial-gradient(ellipse at 78% 45%,#75e6c32c,transparent 36%),linear-gradient(0deg,var(--bg),transparent 35%)
+}
+.hero:after{
+content:"";position:absolute;right:-160px;top:8%;width:650px;height:650px;
+border:1px solid #75e6c32b;border-radius:50%;
+box-shadow:0 0 100px #75e6c31a,inset 0 0 100px #75e6c31a;
+animation:orbit 25s linear infinite;z-index:-1
+}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.hero-inner{position:relative;z-index:3;max-width:760px}
+.kicker{
+display:inline-flex;align-items:center;gap:10px;padding:11px 15px;
+border:1px solid #75e6c366;background:#0a1e2480;backdrop-filter:blur(12px);
+color:var(--green);font:700 10px var(--tech);letter-spacing:2px;margin-bottom:28px
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 1.5s infinite}
+@keyframes pulse{50%{opacity:.3;transform:scale(.7)}}
+.hero h1{font:900 clamp(78px,12vw,145px)/.77 var(--display);letter-spacing:-2px;text-transform:uppercase;text-shadow:0 15px 50px #000}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--green)}
+.hero-copy{max-width:510px;color:#c1d0d4;font-size:15px;line-height:1.9;margin:30px 0}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.hero-meta{margin-top:32px;color:#b6c5ca;font:10px var(--tech);letter-spacing:1px}
+.hero-meta b{color:var(--green)}
+
+.holo{
+position:absolute;right:9%;top:29%;width:235px;height:290px;padding:25px;
+border:1px solid #75e6c366;background:linear-gradient(145deg,#75e6c326,#0a182d99);
+backdrop-filter:blur(14px);box-shadow:0 30px 80px #0009,inset 0 0 30px #75e6c311;
+transform:perspective(900px) rotateY(-15deg) rotateX(7deg);
+animation:holoFloat 6s ease-in-out infinite
+}
+@keyframes holoFloat{50%{transform:perspective(900px) rotateY(-8deg) rotateX(4deg) translateY(-16px)}}
+.holo small{color:var(--green);font:10px var(--tech);letter-spacing:2px}
+.holo strong{display:block;font:900 85px/.9 var(--display);margin-top:48px}
+.holo strong span{color:var(--green)}
+.holo p{font:10px var(--tech);letter-spacing:2px;color:#d6e9e5;margin-top:12px}
+.holo hr{border:0;height:2px;background:linear-gradient(90deg,var(--green),transparent);margin:25px 0}
+.holo em{font:10px var(--tech);color:#a9c3c0;font-style:normal}
+
+.marquee{overflow:hidden;white-space:nowrap;padding:18px 0;background:var(--green);color:#07150f;font:800 12px var(--tech);letter-spacing:2px}
+.marquee-track{display:inline-block;animation:marquee 28s linear infinite}
+.marquee span{margin:0 28px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:linear-gradient(120deg,#0c1824,#10212d);margin:0 0 5px}
+.stat{text-align:center;padding:27px 15px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat strong{display:block;font:900 52px var(--display);color:var(--green)}
+.stat span{font:10px var(--tech);letter-spacing:2px;color:var(--muted)}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;perspective:1200px}
+.image-3d{position:relative;padding:11px;background:linear-gradient(145deg,var(--green),#193b3a 40%,#0b1724);transform:rotateY(-7deg) rotateX(3deg);box-shadow:25px 30px 80px #0009;transition:.5s}
+.image-3d:hover{transform:rotateY(0) rotateX(0) translateY(-7px)}
+.image-3d img{height:460px;object-fit:cover;filter:saturate(.78) contrast(1.08)}
+.image-tag{position:absolute;bottom:25px;left:25px;padding:12px 16px;background:var(--green);color:#06130f;font:800 10px var(--tech);letter-spacing:1px}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;margin-top:42px;perspective:1200px}
+.card{position:relative;padding:30px;min-height:215px;background:linear-gradient(140deg,#1c3340e6,#0a1723);border:1px solid var(--line);box-shadow:0 20px 45px #0005;overflow:hidden;transition:.4s;transform-style:preserve-3d}
+.card:before{content:"";position:absolute;width:180px;height:180px;right:-100px;top:-100px;background:#75e6c333;filter:blur(55px)}
+.card:hover{transform:translateY(-8px) rotateX(3deg);border-color:#75e6c399;box-shadow:0 35px 60px #0008}
+.card small{color:var(--green);font:10px var(--tech);letter-spacing:2px}
+.card .symbol{font-size:28px;color:var(--green);margin:22px 0 13px}
+.card h3{font:700 19px var(--tech);margin-bottom:10px}
+.card p{position:relative;color:var(--muted);font-size:13px;line-height:1.8}
+
+.manifesto{text-align:center;background:radial-gradient(ellipse at center,#75e6c31f,transparent 65%),#0d1925;border-block:1px solid var(--line)}
+.manifesto h2{font:900 clamp(50px,8vw,96px)/.92 var(--display);text-transform:uppercase}
+.manifesto p{max-width:650px;margin:25px auto 0;color:var(--muted);font-size:14px;line-height:1.9}
+
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.phase{padding:30px;background:linear-gradient(145deg,#172c3a,#0b1723);border:1px solid var(--line);border-top:2px solid var(--green);transition:.35s}
+.phase:hover{transform:translateY(-8px);border-color:var(--green)}
+.phase small{color:var(--green);font:700 10px var(--tech);letter-spacing:2px}
+.phase h3{font:800 36px var(--display);margin:18px 0 10px}
+.phase p,.phase li{color:var(--muted);font-size:13px;line-height:1.8}
+.phase ul{list-style:none;margin-top:18px}
+.phase li{margin:8px 0}
+.phase li:before{content:"✦";color:var(--green);margin-right:9px}
+
+.plan-grid,.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.plan-card{padding:30px;background:linear-gradient(145deg,#172c3a,#0b1723);border:1px solid var(--line);position:relative;transition:.35s}
+.plan-card.featured{border-color:var(--green);box-shadow:0 15px 45px #75e6c318}
+.plan-card:hover{transform:translateY(-8px)}
+.plan-card .plan-label{color:var(--green);font:700 10px var(--tech);letter-spacing:2px}
+.plan-card h3{font:800 34px var(--display);margin:14px 0}
+.plan-card p,.plan-card li{font-size:13px;color:var(--muted);line-height:1.8}
+.plan-card ul{list-style:none;margin:18px 0 24px}
+.plan-card li{margin:9px 0}
+.plan-card li:before{content:"✓";color:var(--green);margin-right:10px}
+.plan-card .btn{width:100%}
+
+.ba-wrap{max-width:850px;margin:42px auto 0}
+.ba-slider{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border:1px solid #75e6c366;box-shadow:0 25px 70px #0009;--split:50%}
+.ba-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba-after{clip-path:inset(0 0 0 var(--split))}
+.ba-before{filter:grayscale(.3) brightness(.8)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:var(--green);transform:translateX(-1px);pointer-events:none;box-shadow:0 0 14px var(--green)}
+.ba-handle{position:absolute;left:var(--split);top:50%;width:46px;height:46px;border-radius:50%;background:var(--green);color:#06130f;display:grid;place-items:center;font-size:20px;font-weight:900;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 0 25px #75e6c399}
+.ba-label{position:absolute;top:16px;padding:9px 13px;background:#06131dcc;color:white;font:700 10px var(--tech);letter-spacing:1px}
+.ba-label.left{left:15px}
+.ba-label.right{right:15px}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.note{color:#81949e;font-size:11px;line-height:1.7;margin-top:15px;text-align:center}
+
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:210px;gap:13px;margin-top:40px}
+.gallery figure{position:relative;overflow:hidden;border:1px solid var(--line);background:#101f2d}
+.gallery figure:first-child{grid-row:span 2}
+.gallery img{height:100%;object-fit:cover;transition:.6s;filter:saturate(.8)}
+.gallery figure:hover img{transform:scale(1.08);filter:saturate(1.1)}
+.gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:30px 15px 14px;background:linear-gradient(transparent,#06111de8);font:700 11px var(--tech);letter-spacing:1px}
+
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:42px}
+.tool-card{padding:30px;background:linear-gradient(145deg,#142938,#0b1723);border:1px solid var(--line);box-shadow:0 20px 55px #0006}
+.tool-card h3{font:800 34px var(--display);text-transform:uppercase;margin-bottom:8px}
+.tool-card>p{font-size:12px;color:var(--muted);line-height:1.7;margin-bottom:22px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.field{margin-bottom:13px}
+.field.full{grid-column:1/-1}
+.field label{display:block;color:#c4d4d3;font:700 10px var(--tech);letter-spacing:1px;margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;padding:13px;background:#08131e;color:white;border:1px solid #75e6c333;outline:none;border-radius:0}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green);box-shadow:0 0 18px #75e6c31a}
+.field select option{background:#08131e}
+.result{display:none;margin-top:20px;padding:20px;background:#75e6c313;border:1px solid #75e6c355}
+.result strong{display:block;color:var(--green);font:800 38px var(--display)}
+.result p{color:#c4d4d3;font-size:12px;line-height:1.7;margin-top:5px}
+
+.goal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:40px}
+.goal-option{
+min-height:205px;padding:24px;text-align:left;color:var(--white);
+background:linear-gradient(145deg,#172c3a,#0b1723);
+border:1px solid var(--line);cursor:pointer;transition:.3s
+}
+.goal-option:hover,.goal-option.selected{
+border-color:var(--green);background:linear-gradient(145deg,#1b3b43,#10202d);
+transform:translateY(-6px);box-shadow:0 15px 40px #75e6c322
+}
+.goal-option span{display:block;color:var(--green);font:700 11px var(--tech);margin-bottom:28px}
+.goal-option strong{display:block;font:800 23px var(--display);margin-bottom:10px}
+.goal-option small{color:var(--muted);font-size:11px;line-height:1.7}
+.goal-result{
+display:none;margin-top:20px;padding:22px;border:1px solid var(--line);
+background:#75e6c310;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap
+}
+.goal-result p{color:#c4d4d3;font-size:13px}
+
+.video-frame{min-height:330px;margin-top:40px;display:grid;place-items:center;text-align:center;background:linear-gradient(#06101b99,#06101bcc),url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1800&q=90') center/cover;border:1px solid #75e6c355}
+.video-frame h3{font:800 40px var(--display);text-transform:uppercase}
+.video-frame p{font-size:11px;color:#d4e4e3;margin-top:8px}
+
+.review-card{padding:28px;background:#102231;border:1px solid var(--line);min-height:185px}
+.review-card .stars{color:var(--green);letter-spacing:3px;margin-bottom:15px}
+.review-card h3{font:700 18px var(--tech);margin-bottom:9px}
+.review-card p{color:var(--muted);font-size:13px;line-height:1.8}
+.review-note{margin-top:18px;color:#8fa0a8;font-size:11px;line-height:1.7}
+
+.cta{padding:85px 0;text-align:center;color:#06130f;background:linear-gradient(115deg,#75e6c3,#b0ffe6)}
+.cta h2{font:900 clamp(50px,8vw,88px)/.9 var(--display);text-transform:uppercase;margin-bottom:20px}
+.cta p{font-size:14px;margin-bottom:27px}
+.cta .btn{background:#07150f;color:var(--green);border-color:#07150f}
+
+.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start}
+.contact-info{margin-top:25px;color:#d9e5e4;font-size:14px;line-height:2}
+.contact-info strong{display:block;color:var(--green);font:700 10px var(--tech);letter-spacing:2px;margin-top:15px}
+.contact-info a:hover{color:var(--green)}
+.map-card{margin-top:25px;padding:9px;background:#10202d;border:1px solid #75e6c355}
+.map-card iframe{display:block;width:100%;height:230px;border:0}
+.map-card a{display:block;padding:12px 5px 4px;color:var(--green);font:11px var(--tech)}
+
+.form-card{padding:30px;background:linear-gradient(145deg,#142938,#0b1723);border:1px solid var(--line);box-shadow:0 25px 65px #0007}
+.form-card h3{font:800 42px var(--display);text-transform:uppercase;margin-bottom:20px}
+.steps{display:flex;gap:8px;margin:0 0 25px}
+.step-dot{height:4px;flex:1;background:#30414c}
+.step-dot.active{background:var(--green);box-shadow:0 0 12px #75e6c355}
+.form-step{display:none}
+.form-step.active{display:block}
+.form-step h4{font:700 17px var(--tech);margin-bottom:18px}
+.form-nav{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.form-nav button{min-width:115px}
+.form-message{color:var(--green);font-size:12px;line-height:1.7;margin-top:14px}
+.privacy{color:#84959d;font-size:10px;line-height:1.7;margin-top:15px}
+
+.success-message{text-align:center;padding:40px 15px 30px}
+.success-icon{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;margin:0 auto 22px;background:#75e6c31c;border:2px solid var(--green);color:var(--green);font-size:38px}
+.success-message h3{font:800 clamp(34px,6vw,48px) var(--display);margin:12px 0 15px;color:var(--green)}
+.success-message p{color:#c4d4d3;font-size:14px;line-height:1.9;max-width:430px;margin:0 auto}
+
+.faq-list{max-width:850px;margin:40px auto 0}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;padding:21px 0;background:none;border:0;color:white;text-align:left;display:flex;justify-content:space-between;gap:20px;font:600 14px var(--tech);cursor:pointer}
+.faq-q span{color:var(--green);font-size:20px}
+.faq-a{display:none;padding:0 25px 20px 0;color:var(--muted);font-size:13px;line-height:1.8}
+.faq-item.active .faq-a{display:block}
+
+footer{padding:55px 0 22px;background:#050b12;border-top:1px solid var(--line)}
+.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:35px}
+.footer-copy{max-width:340px;color:var(--muted);font-size:13px;line-height:1.8;margin-top:13px}
+.footer-links h4{font:700 11px var(--tech);color:var(--green);letter-spacing:2px;margin-bottom:17px}
+.footer-links a{display:block;color:var(--muted);font-size:12px;margin:12px 0}
+.footer-links a:hover{color:var(--green)}
+.footer-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#81929b;font-size:11px}
+.disclaimer{color:#71838d;font-size:10px;line-height:1.7;margin-top:17px}
+
+.whatsapp{
+position:fixed;right:22px;bottom:22px;width:56px;height:56px;border-radius:50%;
+display:grid;place-items:center;background:#25d366;color:#052011;font-size:27px;
+font-weight:900;z-index:200;box-shadow:0 0 25px #25d36666;transition:.3s
+}
+.whatsapp:hover{transform:scale(1.1)}
+
+.mobile-sticky-cta{display:none}
+.reveal{opacity:0;transform:translateY(25px);transition:.8s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:900px){
+.holo{right:2%;opacity:.55}
+.nav-links{gap:12px}
+.nav-links a{font-size:9px}
+.split,.contact-layout{gap:30px}
+.goal-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:760px){
+.nav-links{display:none;position:absolute;top:70px;left:5%;width:90%;padding:22px;background:#0c1b28;border:1px solid var(--line);flex-direction:column;align-items:flex-start}
+.nav-links.open{display:flex}
+.menu-toggle{display:block}
+.nav>.btn{display:none}
+.hero{min-height:760px;background-position:58% center}
+.hero h1{font-size:clamp(76px,17vw,110px)}
+.holo{right:-12%;top:43%;opacity:.22;transform:scale(.7)}
+.split,.contact-layout{grid-template-columns:1fr}
+.card-grid,.roadmap,.plan-grid,.review-grid{grid-template-columns:1fr 1fr}
+.tool-grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+
+.mobile-sticky-cta{
+display:block;position:fixed;left:12px;right:12px;bottom:14px;
+z-index:190;text-align:center;padding:15px;background:var(--green);
+color:#06130f;font:800 11px var(--tech);letter-spacing:1px;
+box-shadow:0 8px 30px #0009
+}
+.whatsapp{bottom:82px}
+}
+
+@media(max-width:520px){
+.section{padding:75px 0}
+.hero{padding-top:130px;min-height:730px}
+.hero h1{font-size:76px}
+.hero-copy{font-size:13px}
+.hero-actions .btn{width:100%}
+.hero-meta{font-size:9px;line-height:2}
+.stats{grid-template-columns:1fr}
+.stat{border-right:0;border-bottom:1px solid var(--line)}
+.stat:last-child{border-bottom:0}
+.card-grid,.roadmap,.plan-grid,.review-grid{grid-template-columns:1fr}
+.image-3d img{height:340px}
+.fields{grid-template-columns:1fr}
+.field.full{grid-column:auto}
+.tool-card,.form-card{padding:22px}
+.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:145px}
+.ba-slider{aspect-ratio:4/3}
+.footer-top{flex-direction:column}
+.holo{display:none}
+.goal-grid{grid-template-columns:1fr 1fr;gap:10px}
+.goal-option{padding:17px;min-height:180px}
+.goal-option strong{font-size:20px}
+.goal-result{align-items:flex-start;flex-direction:column}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<header>
+<div class="container nav">
+<a class="logo" href="#home">FIT<span>WITH</span>ARJUN.</a>
+
+<nav class="nav-links" id="navLinks">
+<a href="#program">PROGRAM</a>
+<a href="#plans">PLANS</a>
+<a href="#results">RESULTS</a>
+<a href="#tools">FITNESS TOOLS</a>
+<a href="#gallery">GALLERY</a>
+<a href="#coach">COACH</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+<a class="btn" href="#contact">START YOUR JOURNEY ↗</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main>
+
+<section class="hero grid-bg" id="home">
+<div class="holo">
+<small>FITNESS PROTOCOL / 001</small>
+<strong>12<span>.</span></strong>
+<p>WEEK TRANSFORMATION</p>
+<hr>
+<em>TRAIN SMARTER. LIVE STRONGER.</em>
+</div>
+
+<div class="container">
+<div class="hero-inner">
+<div class="kicker"><span class="dot"></span> NEXT LEVEL FITNESS EXPERIENCE</div>
+<h1>REBUILD<br>YOUR<br><span class="outline">LIMITS.</span></h1>
+
+<p class="hero-copy">
+Your lifestyle. Your goals. Your transformation.
+Experience personalised fitness and nutrition coaching designed around your real-world routine.
+</p>
+
+<div class="hero-actions">
+<a class="btn" href="#contact">START YOUR TRANSFORMATION ↗</a>
+<a class="btn secondary" href="#program">EXPLORE PROGRAM ↓</a>
+</div>
+
+<div class="hero-meta">
+<b>●</b> PERSONAL COACHING / FITNESS & NUTRITION / 12-WEEK JOURNEY
+</div>
+</div>
+</div>
+</section>
+
+<!-- INTERACTIVE GOAL SELECTOR -->
+<section class="section grid-bg" id="goal-selector">
+<div class="container">
+<div class="eyebrow">START WITH YOUR GOAL</div>
+<h2 class="heading">WHAT DO YOU WANT<br><span>TO ACHIEVE?</span></h2>
+<p class="desc">Choose your primary fitness goal and let's find the right starting point for your journey.</p>
+
+<div class="goal-grid">
+<button class="goal-option" type="button" data-goal="Fat Loss">
+<span>01</span>
+<strong>FAT LOSS</strong>
+<small>Build healthier habits and work towards your fitness goals.</small>
+</button>
+
+<button class="goal-option" type="button" data-goal="Muscle Building">
+<span>02</span>
+<strong>MUSCLE GAIN</strong>
+<small>Focus on strength, training and muscle development.</small>
+</button>
+
+<button class="goal-option" type="button" data-goal="Weight Gain">
+<span>03</span>
+<strong>WEIGHT GAIN</strong>
+<small>Work towards a suitable strength and nutrition routine.</small>
+</button>
+
+<button class="goal-option" type="button" data-goal="General Fitness">
+<span>04</span>
+<strong>GENERAL FITNESS</strong>
+<small>Improve your activity, fitness and everyday routine.</small>
+</button>
+</div>
+
+<div class="goal-result" id="goalResult" aria-live="polite">
+<p id="goalResultText">Choose a goal to get started.</p>
+<button class="btn" id="goalContinue" type="button">BUILD MY FITNESS PLAN ↗</button>
+</div>
+</div>
+</section>
+
+<div class="marquee">
+<div class="marquee-track">
+<span>BUILD YOUR STRENGTH ✦</span>
+<span>REDEFINE YOUR ROUTINE ✦</span>
+<span>TRAIN WITH PURPOSE ✦</span>
+<span>MOVE BEYOND LIMITS ✦</span>
+<span>BUILD YOUR STRENGTH ✦</span>
+<span>REDEFINE YOUR ROUTINE ✦</span>
+<span>TRAIN WITH PURPOSE ✦</span>
+<span>MOVE BEYOND LIMITS ✦</span>
+</div>
+</div>
+
+<div class="container">
+<div class="stats">
+<div class="stat"><strong>08+</strong><span>Years of Experience</span></div>
+<div class="stat"><strong>12</strong><span>Weeks of Coaching</span></div>
+<div class="stat"><strong>1:1</strong><span>Personal Guidance</span></div>
+</div>
+</div>
+
+<section class="section grid-bg">
+<div class="container split">
+<div class="reveal">
+<div class="eyebrow">THE NEW FITNESS STANDARD</div>
+<h2 class="heading">YOUR BODY.<br>YOUR RULES.<br><span>YOUR FUTURE.</span></h2>
+<p class="desc">
+Busy schedules and everyday responsibilities can make fitness challenging.
+The right approach starts with understanding your lifestyle and building a routine that works for you.
+</p>
+<br>
+<a class="btn" href="#contact">FIND YOUR STARTING POINT ↗</a>
+</div>
+
+<div class="image-3d reveal">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=90" alt="Modern gym">
+<div class="image-tag">THE FUTURE STARTS NOW</div>
+</div>
+</div>
+</section>
+
+<section class="section" style="background:#0b1622" id="benefits">
+<div class="container">
+<div class="eyebrow">THE EXPERIENCE</div>
+<h2 class="heading">ENGINEERED FOR<br><span>YOUR GOALS.</span></h2>
+<p class="desc">A coaching experience built around your current fitness level, personal goals and everyday routine.</p>
+
+<div class="card-grid">
+<article class="card reveal">
+<small>01 / TRAINING</small><div class="symbol">✳</div>
+<h3>PERSONALISED TRAINING</h3>
+<p>Workout guidance based on your fitness level, time and objectives.</p>
+</article>
+
+<article class="card reveal">
+<small>02 / NUTRITION</small><div class="symbol">◈</div>
+<h3>NUTRITION GUIDANCE</h3>
+<p>Practical food guidance that considers your preferences and lifestyle.</p>
+</article>
+
+<article class="card reveal">
+<small>03 / TRACKING</small><div class="symbol">◎</div>
+<h3>PROGRESS TRACKING</h3>
+<p>Regular progress reviews to identify improvements and adjust your plan.</p>
+</article>
+
+<article class="card reveal">
+<small>04 / SUPPORT</small><div class="symbol">↗</div>
+<h3>ACCOUNTABILITY</h3>
+<p>Guidance and check-ins to help you stay focused on your journey.</p>
+</article>
+
+<article class="card reveal">
+<small>05 / ROUTINE</small><div class="symbol">⌁</div>
+<h3>FLEXIBLE ROUTINE</h3>
+<p>Fitness planning that takes your work schedule into account.</p>
+</article>
+
+<article class="card reveal">
+<small>06 / HABITS</small><div class="symbol">✦</div>
+<h3>LONG-TERM HABITS</h3>
+<p>Build sustainable habits that go beyond a short-term program.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section manifesto grid-bg">
+<div class="container reveal">
+<div class="eyebrow">THE MINDSET SHIFT</div>
+<h2>DON'T CHASE<br><span>PERFECTION.</span><br>BUILD <span>CONSISTENCY.</span></h2>
+<p>No extreme shortcuts. No one-size-fits-all routines. Just practical training, personalised guidance and a sustainable approach to fitness.</p>
+</div>
+</section>
+
+<section class="section grid-bg" id="program">
+<div class="container">
+<div class="eyebrow">THE 12-WEEK PROTOCOL</div>
+<h2 class="heading">THREE PHASES.<br><span>ONE JOURNEY.</span></h2>
+<p class="desc">A structured coaching journey. Your individual plan and progress depend on your assessment, goals and consistency.</p>
+
+<div class="roadmap">
+<article class="phase reveal">
+<small>PHASE 01 / WEEK 01–04</small>
+<h3>THE FOUNDATION</h3>
+<p>Understand your starting point and establish a practical routine.</p>
+<ul>
+<li>Initial fitness assessment</li>
+<li>Personalised workout planning</li>
+<li>Nutrition routine guidance</li>
+<li>Habit development</li>
+</ul>
+</article>
+
+<article class="phase reveal">
+<small>PHASE 02 / WEEK 05–08</small>
+<h3>THE BUILD</h3>
+<p>Work on consistency and review how your routine is progressing.</p>
+<ul>
+<li>Workout plan adjustments</li>
+<li>Regular progress reviews</li>
+<li>Nutrition guidance</li>
+<li>Routine refinement</li>
+</ul>
+</article>
+
+<article class="phase reveal">
+<small>PHASE 03 / WEEK 09–12</small>
+<h3>THE EVOLUTION</h3>
+<p>Strengthen your habits and prepare for sustainable progress.</p>
+<ul>
+<li>Progress assessment</li>
+<li>Consistency planning</li>
+<li>Long-term habit strategy</li>
+<li>Next-step guidance</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section" id="plans" style="background:#0b1622">
+<div class="container">
+<div class="eyebrow">CHOOSE YOUR STARTING POINT</div>
+<h2 class="heading">COACHING<br><span>OPTIONS.</span></h2>
+<p class="desc">Every plan begins with a conversation about your goals, schedule and requirements. Final recommendations and fees are discussed during your free consultation.</p>
+
+<div class="plan-grid">
+<article class="plan-card reveal">
+<div class="plan-label">OPTION 01</div>
+<h3>FITNESS STARTER</h3>
+<p>Build a consistent foundation with practical guidance.</p>
+<ul>
+<li>Goal and fitness assessment</li>
+<li>Workout routine guidance</li>
+<li>Habit-building support</li>
+<li>Progress check-ins</li>
+</ul>
+<button class="btn secondary plan-select" type="button" data-plan="Fitness Starter">DISCUSS THIS PLAN ↗</button>
+</article>
+
+<article class="plan-card featured reveal">
+<div class="plan-label">OPTION 02 / PERSONAL GUIDANCE</div>
+<h3>12-WEEK TRANSFORMATION</h3>
+<p>A structured coaching journey focused on sustainable progress.</p>
+<ul>
+<li>Personalised training plan</li>
+<li>Nutrition guidance</li>
+<li>Regular progress reviews</li>
+<li>Ongoing accountability</li>
+</ul>
+<button class="btn plan-select" type="button" data-plan="12-Week Transformation">GET STARTED ↗</button>
+</article>
+
+<article class="plan-card reveal">
+<div class="plan-label">OPTION 03</div>
+<h3>1:1 COACHING</h3>
+<p>Discuss a coaching approach around your individual needs.</p>
+<ul>
+<li>Personal consultation</li>
+<li>Flexible routine planning</li>
+<li>Individual goal setting</li>
+<li>Guidance and follow-up</li>
+</ul>
+<button class="btn secondary plan-select" type="button" data-plan="1:1 Coaching">DISCUSS THIS PLAN ↗</button>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section manifesto">
+<div class="container reveal">
+<div class="eyebrow">REAL PEOPLE. REAL JOURNEYS.</div>
+<h2>CONSISTENCY<br>BUILDS <span>CHANGE.</span></h2>
+<p>Every fitness journey is personal. Progress takes time, patience and a plan that fits your life.</p>
+</div>
+</section>
+
+<section class="section" id="results" style="background:#0b1622">
+<div class="container">
+<div class="eyebrow">VISUALISE THE JOURNEY</div>
+<h2 class="heading">PROGRESS YOU<br><span>CAN SEE.</span></h2>
+<p class="desc">Move the slider to compare two sample fitness images. Replace these with genuine client transformation photos only when you have permission to publish them.</p>
+
+<div class="ba-wrap reveal">
+<div class="ba-slider" id="baSlider">
+<img class="ba-before" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1500&q=85" alt="Before comparison sample">
+<img class="ba-after" src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1500&q=85" alt="After comparison sample">
+<span class="ba-label left">BEFORE</span>
+<span class="ba-label right">AFTER</span>
+<div class="ba-line"></div>
+<div class="ba-handle">↔</div>
+<input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Compare images">
+</div>
+<p class="note">DEMO VISUAL ONLY — These are sample fitness images, not a verified client transformation.</p>
+</div>
+</div>
+</section>
+
+<section class="section grid-bg" id="tools">
+<div class="container">
+<div class="eyebrow">INTERACTIVE FITNESS TOOLS</div>
+<h2 class="heading">KNOW YOUR<br><span>NUMBERS.</span></h2>
+<p class="desc">Use these calculators for general estimates. They are not medical assessments or personalised diet prescriptions.</p>
+
+<div class="tool-grid">
+
+<div class="tool-card reveal">
+<div class="eyebrow">TOOL 01 / BODY MASS INDEX</div>
+<h3>BMI CALCULATOR</h3>
+<p>Enter your height and weight to estimate your Body Mass Index.</p>
+
+<div class="fields">
+<div class="field">
+<label for="bmiWeight">WEIGHT (KG)</label>
+<input id="bmiWeight" type="number" min="20" max="300" step="0.1" placeholder="e.g. 75">
+</div>
+<div class="field">
+<label for="bmiHeight">HEIGHT (CM)</label>
+<input id="bmiHeight" type="number" min="100" max="230" step="0.1" placeholder="e.g. 175">
+</div>
+</div>
+
+<button class="btn" id="bmiButton" type="button">CALCULATE BMI ↗</button>
+
+<div class="result" id="bmiResult" aria-live="polite">
+<strong id="bmiValue">--</strong>
+<p id="bmiCategory"></p>
+</div>
+</div>
+
+<div class="tool-card reveal">
+<div class="eyebrow">TOOL 02 / DAILY ENERGY ESTIMATE</div>
+<h3>CALORIE CALCULATOR</h3>
+<p>Estimate daily calorie needs using the Mifflin-St Jeor equation.</p>
+
+<div class="fields">
+<div class="field">
+<label for="calAge">AGE</label>
+<input id="calAge" type="number" min="18" max="100" placeholder="e.g. 28">
+</div>
+
+<div class="field">
+<label for="calSex">SEX FOR EQUATION</label>
+<select id="calSex">
+<option value="">Select</option>
+<option value="male">Male</option>
+<option value="female">Female</option>
+</select>
+</div>
+
+<div class="field">
+<label for="calWeight">WEIGHT (KG)</label>
+<input id="calWeight" type="number" min="20" max="300" step=".1" placeholder="e.g. 75">
+</div>
+
+<div class="field">
+<label for="calHeight">HEIGHT (CM)</label>
+<input id="calHeight" type="number" min="100" max="230" step=".1" placeholder="e.g. 175">
+</div>
+
+<div class="field full">
+<label for="calActivity">ACTIVITY LEVEL</label>
+<select id="calActivity">
+<option value="">Choose activity</option>
+<option value="1.2">Sedentary — little exercise</option>
+<option value="1.375">Light — 1 to 3 days/week</option>
+<option value="1.55">Moderate — 3 to 5 days/week</option>
+<option value="1.725">Very active — 6 to 7 days/week</option>
+<option value="1.9">Extra active — very intense activity</option>
+</select>
+</div>
+
+<div class="field full">
+<label for="calGoal">GOAL</label>
+<select id="calGoal">
+<option value="maintain">Maintain weight</option>
+<option value="loss">Weight loss estimate</option>
+<option value="gain">Weight gain estimate</option>
+</select>
+</div>
+</div>
+
+<button class="btn" id="calButton" type="button">ESTIMATE CALORIES ↗</button>
+
+<div class="result" id="calResult" aria-live="polite">
+<strong id="calValue">--</strong>
+<p id="calExplain"></p>
+</div>
+</div>
+
+<!-- NEW PROTEIN AND WATER CALCULATOR -->
+<div class="tool-card reveal">
+<div class="eyebrow">TOOL 03 / DAILY NUTRITION ESTIMATE</div>
+<h3>PROTEIN & WATER</h3>
+<p>Get a general estimate of daily protein and water requirements based on your body weight.</p>
+
+<div class="fields">
+<div class="field full">
+<label for="nutritionWeight">YOUR WEIGHT (KG)</label>
+<input id="nutritionWeight" type="number" min="20" max="300" step="0.1" placeholder="e.g. 75">
+</div>
+
+<div class="field full">
+<label for="nutritionActivity">ACTIVITY LEVEL</label>
+<select id="nutritionActivity">
+<option value="1">Light activity</option>
+<option value="1.15" selected>Moderate activity</option>
+<option value="1.3">High activity</option>
+</select>
+</div>
+</div>
+
+<button class="btn" id="nutritionButton" type="button">CALCULATE INTAKE ↗</button>
+
+<div class="result" id="nutritionResult" aria-live="polite">
+<strong id="proteinValue">--</strong>
+<p id="proteinExplain">Estimated daily protein range.</p>
+<strong id="waterValue" style="margin-top:18px">--</strong>
+<p id="waterExplain">Estimated daily water range.</p>
+</div>
+</div>
+
+</div>
+
+<p class="note">BMI, calorie, protein and water values are estimates, not a diagnosis or prescribed intake. Consult a qualified professional for individual guidance.</p>
+</div>
+</section>
+
+<section class="section" id="gallery" style="background:#0b1622">
+<div class="container">
+<div class="eyebrow">THE FITNESS ENVIRONMENT</div>
+<h2 class="heading">TRAIN WITH<br><span>PURPOSE.</span></h2>
+<p class="desc">A visual look at training, strength and an active lifestyle. Replace sample stock images with your own gym and client photographs when available.</p>
+
+<div class="gallery reveal">
+<figure>
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=85" alt="Gym interior">
+<figcaption>THE TRAINING SPACE</figcaption>
+</figure>
+<figure>
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85" alt="Strength training">
+<figcaption>STRENGTH</figcaption>
+</figure>
+<figure>
+<img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=85" alt="Fitness workout">
+<figcaption>DISCIPLINE</figcaption>
+</figure>
+<figure>
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Workout session">
+<figcaption>CONSISTENCY</figcaption>
+</figure>
+<figure>
+<img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=85" alt="Fitness equipment">
+<figcaption>PERFORMANCE</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="section" id="coach">
+<div class="container split">
+<div class="image-3d reveal">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1400&q=90" alt="Fitness coaching">
+<div class="image-tag">YOUR COACH / ARJUN</div>
+</div>
+
+<div class="reveal">
+<div class="eyebrow">THE PERSON BEHIND THE PLAN</div>
+<h2 class="heading">MEET<br><span>ARJUN.</span></h2>
+<p class="desc">Arjun Malhotra is a Fitness & Nutrition Coach with 8+ years of experience. His coaching approach focuses on practical training, personalised guidance and sustainable lifestyle habits.</p>
+
+<div style="margin:22px 0;color:#d8e4e2;font-size:13px;line-height:2.4">
+<div>✦ 8+ years of coaching experience</div>
+<div>✦ Personalised fitness guidance</div>
+<div>✦ Practical nutrition support</div>
+<div>✦ Based in Mayur Vihar, Delhi</div>
+</div>
+
+<a class="btn" href="#contact">CONNECT WITH ARJUN ↗</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="testimonials" style="background:#0b1622">
+<div class="container">
+<div class="eyebrow">CLIENT EXPERIENCE</div>
+<h2 class="heading">TRUST IS BUILT<br><span>THROUGH ACTION.</span></h2>
+<p class="desc">We value honest feedback and individual progress. Verified client feedback can be added here as it becomes available.</p>
+
+<div class="review-grid">
+<article class="review-card reveal">
+<div class="stars">✦ ✦ ✦</div>
+<h3>YOUR JOURNEY MATTERS</h3>
+<p>Every client starts with different goals, routines and challenges. Coaching begins by understanding what works for you.</p>
+</article>
+
+<article class="review-card reveal">
+<div class="stars">✦ ✦ ✦</div>
+<h3>CONSISTENCY OVER QUICK FIXES</h3>
+<p>Focus on sustainable habits, practical training and steady progress rather than unrealistic promises.</p>
+</article>
+
+<article class="review-card reveal">
+<div class="stars">✦ ✦ ✦</div>
+<h3>PERSONALISED SUPPORT</h3>
+<p>Your feedback helps shape the plan as your fitness, schedule and requirements evolve.</p>
+</article>
+</div>
+
+<p class="review-note">Note: These are brand principles, not customer reviews. Genuine testimonials may be published here with the client's permission.</p>
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<div class="eyebrow" style="color:#0a4939">YOUR NEXT MOVE</div>
+<h2>STOP WAITING.<br>START BUILDING.</h2>
+<p>Your transformation journey begins with a conversation.</p>
+<a class="btn" href="#contact">BOOK YOUR FREE CONSULTATION ↗</a>
+</div>
+</section>
+
+<section class="section grid-bg" id="contact">
+<div class="container contact-layout">
+
+<div>
+<div class="eyebrow">INITIALISE YOUR JOURNEY</div>
+<h2 class="heading">LET'S BUILD<br><span>YOUR PLAN.</span></h2>
+<p class="desc">Share your fitness goals through the enquiry form. Our team will review your details and connect with you shortly.</p>
+
+<div class="contact-info">
+<strong>PHONE / WHATSAPP</strong>
+<a href="tel:+918535067778">+91 8535067778</a>
+
+<strong>EMAIL</strong>
+<a href="mailto:deevashkarr@gmail.com">deevashkarr@gmail.com</a>
+
+<strong>LOCATION</strong>
+Mayur Vihar, Delhi, India
+</div>
+
+<div class="map-card">
+<iframe src="https://maps.google.com/maps?q=Mayur%20Vihar%2C%20Delhi%2C%20India&output=embed" title="Google Maps - Mayur Vihar Delhi" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+<a href="https://www.google.com/maps/search/?api=1&query=Mayur+Vihar+Delhi" target="_blank" rel="noopener">OPEN LOCATION IN GOOGLE MAPS ↗</a>
+</div>
+</div>
+
+<div class="form-card" id="formCard">
+<div class="eyebrow">FREE 1-ON-1 CONSULTATION</div>
+<h3>LET'S TALK.</h3>
+
+<div class="steps">
+<span class="step-dot active"></span>
+<span class="step-dot"></span>
+<span class="step-dot"></span>
+</div>
+
+<form id="leadForm">
+
+<div class="form-step active" data-step="0">
+<h4>01 — YOUR DETAILS</h4>
+
+<div class="field">
+<label for="leadName">FULL NAME *</label>
+<input id="leadName" name="name" required autocomplete="name" placeholder="Enter your name">
+</div>
+
+<div class="field">
+<label for="leadPhone">PHONE NUMBER *</label>
+<input id="leadPhone" name="phone" required type="tel" pattern="[0-9+\-\s]{10,16}" autocomplete="tel" placeholder="Enter phone number">
+</div>
+
+<div class="field">
+<label for="leadEmail">EMAIL ADDRESS</label>
+<input id="leadEmail" name="email" type="email" autocomplete="email" placeholder="Enter email">
+</div>
+
+<div class="form-nav">
+<span></span>
+<button class="btn" type="button" data-next>CONTINUE →</button>
+</div>
+</div>
+
+<div class="form-step" data-step="1">
+<h4>02 — YOUR FITNESS GOAL</h4>
+
+<div class="fields">
+<div class="field">
+<label for="leadAge">AGE</label>
+<input id="leadAge" name="age" type="number" min="18" max="100" placeholder="Your age">
+</div>
+
+<div class="field">
+<label for="leadGoal">PRIMARY GOAL *</label>
+<select id="leadGoal" name="goal" required>
+<option value="">Choose goal</option>
+<option>Fat Loss</option>
+<option>Muscle Building</option>
+<option>Weight Gain</option>
+<option>Body Transformation</option>
+<option>General Fitness</option>
+<option>Healthy Lifestyle</option>
+</select>
+</div>
+</div>
+
+<div class="field">
+<label for="leadExperience">CURRENT FITNESS LEVEL</label>
+<select id="leadExperience" name="experience">
+<option value="">Select level</option>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+<option>Returning after a break</option>
+</select>
+</div>
+
+<div class="form-nav">
+<button class="btn secondary" type="button" data-prev>← BACK</button>
+<button class="btn" type="button" data-next>CONTINUE →</button>
+</div>
+</div>
+
+<div class="form-step" data-step="2">
+<h4>03 — A LITTLE MORE ABOUT YOU</h4>
+
+<div class="field">
+<label for="leadMessage">YOUR ROUTINE / REQUIREMENTS</label>
+<textarea id="leadMessage" name="message" rows="4" placeholder="Tell us about your goals, routine or questions..."></textarea>
+</div>
+
+<div class="field">
+<label for="leadContact">PREFERRED CONTACT METHOD</label>
+<select id="leadContact" name="contactMethod">
+<option>WhatsApp</option>
+<option>Phone Call</option>
+<option>Email</option>
+</select>
+</div>
+
+<div class="form-nav">
+<button class="btn secondary" type="button" data-prev>← BACK</button>
+<button class="btn" type="submit" id="submitBtn">SUBMIT ENQUIRY ↗</button>
+</div>
+</div>
+
+</form>
+
+<div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+<p class="privacy">By submitting, you agree to be contacted about your enquiry. Your details are used to respond to your request. Do not include sensitive medical information in this form.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" style="background:#0b1622" id="faq">
+<div class="container">
+<div style="text-align:center">
+<div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
+<h2 class="heading">NEED TO <span>KNOW?</span></h2>
+</div>
+
+<div class="faq-list">
+<div class="faq-item">
+<button class="faq-q">Is the initial consultation free? <span>+</span></button>
+<div class="faq-a">Yes. The initial consultation is free. You can discuss your goals and understand the coaching approach. Any paid program will be explained separately.</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-q">Is this suitable for working professionals? <span>+</span></button>
+<div class="faq-a">The coaching approach considers your schedule, commitments and available time. Your requirements will be discussed before planning.</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-q">Do I need a gym membership? <span>+</span></button>
+<div class="faq-a">Share your available equipment and workout preferences during the consultation so the appropriate training approach can be discussed.</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-q">Will I get nutrition guidance? <span>+</span></button>
+<div class="faq-a">Nutrition guidance can be discussed according to your goals, food preferences and individual requirements.</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-q">Are results guaranteed in 12 weeks? <span>+</span></button>
+<div class="faq-a">No specific result is guaranteed. Individual progress varies depending on many personal factors and consistency.</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-top">
+
+<div>
+<a class="logo" href="#home">FIT<span>WITH</span>ARJUN.</a>
+<p class="footer-copy">Personalised fitness and nutrition coaching. Build sustainable habits, train with purpose and create a healthier lifestyle.</p>
+</div>
+
+<div class="footer-links">
+<h4>EXPLORE</h4>
+<a href="#program">12-Week Program</a>
+<a href="#plans">Coaching Options</a>
+<a href="#results">Before & After</a>
+<a href="#tools">Fitness Tools</a>
+<a href="#gallery">Gallery</a>
+<a href="#coach">About Coach</a>
+</div>
+
+<div class="footer-links">
+<h4>CONTACT</h4>
+<a href="tel:+918535067778">+91 8535067778</a>
+<a href="mailto:deevashkarr@gmail.com">Email</a>
+<a href="https://www.google.com/maps/search/?api=1&query=Mayur+Vihar+Delhi" target="_blank" rel="noopener">Mayur Vihar, Delhi</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<span>© <span id="year"></span> FitWithArjun. All rights reserved.</span>
+<span>BUILT FOR A STRONGER TOMORROW.</span>
+</div>
+
+<p class="disclaimer">Disclaimer: Fitness calculators provide estimates only and are not medical assessments or individual medical advice. Consult a qualified healthcare professional before starting a new exercise or nutrition program if you have a health concern. Individual results vary.</p>
+</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918535067778?text=Hi%20Arjun%2C%20I%20am%20interested%20in%20your%2012-week%20fitness%20program." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+
+<a href="#contact" class="mobile-sticky-cta">START YOUR TRANSFORMATION ↗</a>
+
+<script>
+const GOOGLE_SCRIPT_URL="https://script.google.com/macros/s/AKfycbyPtnsSwr3iegYzDzq5Ya1tgzMlGXbhsiIytY1ge5jJX9dPqkj_lQwoMwME_SzSZdLFYA/exec";
+
+// Mobile navigation
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+
+menuToggle.addEventListener("click",()=>{
+const open=navLinks.classList.toggle("open");
+menuToggle.setAttribute("aria-expanded",String(open));
+menuToggle.textContent=open?"×":"☰";
+});
+
+navLinks.querySelectorAll("a").forEach(a=>{
+a.addEventListener("click",()=>{
+navLinks.classList.remove("open");
+menuToggle.setAttribute("aria-expanded","false");
+menuToggle.textContent="☰";
+});
+});
+
+// Scroll progress
+window.addEventListener("scroll",()=>{
+const max=document.documentElement.scrollHeight-window.innerHeight;
+document.getElementById("progress").style.width=(max>0?window.scrollY/max*100:0)+"%";
+});
+
+// Reveal animations
+if("IntersectionObserver"in window){
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.12});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+}else{
+document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
+}
+
+// Before / After slider
+const baSlider=document.getElementById("baSlider");
+
+document.getElementById("baRange").addEventListener("input",e=>{
+baSlider.style.setProperty("--split",e.target.value+"%");
+});
+
+// BMI Calculator
+document.getElementById("bmiButton").addEventListener("click",()=>{
+const weight=Number(document.getElementById("bmiWeight").value);
+const height=Number(document.getElementById("bmiHeight").value)/100;
+const result=document.getElementById("bmiResult");
+
+if(!weight||!height||weight<20||weight>300||height<1||height>2.3){
+alert("Please enter a valid weight and height.");
+return;
+}
+
+const bmi=weight/(height*height);
+let category;
+
+if(bmi<18.5)category="Underweight range";
+else if(bmi<25)category="Healthy weight range";
+else if(bmi<30)category="Overweight range";
+else category="Obesity range";
+
+document.getElementById("bmiValue").textContent=bmi.toFixed(1);
+document.getElementById("bmiCategory").textContent=category+". BMI is a screening estimate, not a diagnosis.";
+result.style.display="block";
+});
+
+// Calorie Calculator
+document.getElementById("calButton").addEventListener("click",()=>{
+const age=Number(document.getElementById("calAge").value);
+const sex=document.getElementById("calSex").value;
+const weight=Number(document.getElementById("calWeight").value);
+const height=Number(document.getElementById("calHeight").value);
+const activity=Number(document.getElementById("calActivity").value);
+const goal=document.getElementById("calGoal").value;
+
+if(!age||age<18||age>100||!sex||!weight||weight<20||weight>300||!height||height<100||height>230||!activity){
+alert("Please complete all calorie calculator fields with valid values.");
+return;
+}
+
+const bmr=10*weight+6.25*height-5*age+(sex==="male"?5:-161);
+const maintenance=bmr*activity;
+
+let target=maintenance;
+let note="Estimated maintenance calories per day.";
+
+if(goal==="loss"){
+target=maintenance-300;
+note="Approximate moderate deficit from estimated maintenance. Avoid aggressive restriction.";
+}
+
+if(goal==="gain"){
+target=maintenance+250;
+note="Approximate modest surplus above estimated maintenance.";
+}
+
+document.getElementById("calValue").textContent=Math.round(target).toLocaleString("en-IN")+" kcal/day";
+
+document.getElementById("calExplain").textContent=
+note+" Estimated maintenance: "+
+Math.round(maintenance).toLocaleString("en-IN")+
+" kcal/day. This is an estimate, not a prescribed intake.";
+
+document.getElementById("calResult").style.display="block";
+});
+
+// Protein and Water Calculator
+document.getElementById("nutritionButton").addEventListener("click",()=>{
+const weight=Number(document.getElementById("nutritionWeight").value);
+const activity=Number(document.getElementById("nutritionActivity").value);
+
+if(!weight||weight<20||weight>300||!activity){
+alert("Please enter a valid weight between 20 and 300 kg.");
+return;
+}
+
+// General illustrative estimates, not personalised prescriptions.
+const proteinLow=Math.round(weight*1.2*activity);
+const proteinHigh=Math.round(weight*1.6*activity);
+const waterLow=Math.round(weight*30);
+const waterHigh=Math.round(weight*35);
+
+document.getElementById("proteinValue").textContent=
+proteinLow+"–"+proteinHigh+" g/day";
+
+document.getElementById("proteinExplain").textContent=
+"Estimated daily protein range. Individual needs vary.";
+
+document.getElementById("waterValue").textContent=
+(waterLow/1000).toFixed(1)+"–"+(waterHigh/1000).toFixed(1)+" L/day";
+
+document.getElementById("waterExplain").textContent=
+"Estimated daily fluid range. Needs vary with climate, activity and health.";
+
+document.getElementById("nutritionResult").style.display="block";
+});
+
+// Interactive Goal Selector
+let selectedFitnessGoal="";
+
+document.querySelectorAll(".goal-option").forEach(button=>{
+button.addEventListener("click",()=>{
+document.querySelectorAll(".goal-option").forEach(option=>{
+option.classList.remove("selected");
+});
+
+button.classList.add("selected");
+selectedFitnessGoal=button.dataset.goal;
+
+document.getElementById("goalResultText").textContent=
+"Your selected goal: "+selectedFitnessGoal;
+
+document.getElementById("goalResult").style.display="flex";
+});
+});
+
+document.getElementById("goalContinue").addEventListener("click",()=>{
+if(!selectedFitnessGoal){
+alert("Please select your fitness goal first.");
+return;
+}
+
+document.getElementById("leadGoal").value=selectedFitnessGoal;
+
+document.getElementById("contact").scrollIntoView({
+behavior:"smooth"
+});
+});
+
+// Coaching Plan Selection
+document.querySelectorAll(".plan-select").forEach(button=>{
+button.addEventListener("click",()=>{
+const selectedPlan=button.dataset.plan;
+const messageField=document.getElementById("leadMessage");
+
+messageField.value=
+"I am interested in the "+selectedPlan+" coaching plan.";
+
+document.getElementById("contact").scrollIntoView({
+behavior:"smooth"
+});
+});
+});
+
+// Multi-step enquiry form
+const form=document.getElementById("leadForm");
+const formCard=document.getElementById("formCard");
+const steps=[...document.querySelectorAll(".form-step")];
+const stepDots=[...document.querySelectorAll(".step-dot")];
+const messageBox=document.getElementById("formMessage");
+const submitBtn=document.getElementById("submitBtn");
+
+let currentStep=0;
+
+function showStep(index){
+currentStep=index;
+
+steps.forEach((step,i)=>{
+step.classList.toggle("active",i===index);
+});
+
+stepDots.forEach((dot,i)=>{
+dot.classList.toggle("active",i<=index);
+});
+
+messageBox.textContent="";
+}
+
+function validateStep(index){
+for(const field of steps[index].querySelectorAll("[required]")){
+if(!field.reportValidity())return false;
+}
+return true;
+}
+
+document.querySelectorAll("[data-next]").forEach(btn=>{
+btn.addEventListener("click",()=>{
+if(validateStep(currentStep)){
+showStep(Math.min(currentStep+1,2));
+}
+});
+});
+
+document.querySelectorAll("[data-prev]").forEach(btn=>{
+btn.addEventListener("click",()=>{
+showStep(Math.max(currentStep-1,0));
+});
+});
+
+form.addEventListener("submit",async event=>{
+event.preventDefault();
+
+if(!validateStep(currentStep))return;
+
+submitBtn.disabled=true;
+submitBtn.textContent="SUBMITTING...";
+messageBox.textContent="Please wait while we submit your enquiry...";
+
+const data=Object.fromEntries(new FormData(form).entries());
+
+const enquiry={
+name:data.name||"",
+phone:data.phone||"",
+email:data.email||"",
+age:data.age||"",
+goal:data.goal||"",
+experience:data.experience||"",
+message:data.message||"",
+contactMethod:data.contactMethod||"",
+source:"FitWithArjun Website"
+};
+
+try{
+
+if(!GOOGLE_SCRIPT_URL.startsWith("https://script.google.com/")){
+throw new Error("Google Sheets URL is not configured.");
+}
+
+await fetch(GOOGLE_SCRIPT_URL,{
+method:"POST",
+mode:"no-cors",
+headers:{
+"Content-Type":"text/plain;charset=utf-8"
+},
+body:JSON.stringify(enquiry)
+});
+
+formCard.innerHTML=`
+<div class="success-message">
+<div class="success-icon">✓</div>
+<div class="eyebrow">ENQUIRY RECEIVED</div>
+<h3>THANK YOU SO MUCH!</h3>
+<p>Your enquiry has been submitted for processing. We truly appreciate your interest in FitWithArjun.</p>
+<p style="margin-top:15px">Our team will review your details and connect with you shortly.</p>
+<p style="margin-top:20px;color:var(--green);font-weight:700">Please keep your phone available for our follow-up.</p>
+<a class="btn" style="margin-top:25px" href="#home">BACK TO HOME ↑</a>
+</div>
+`;
+
+}catch(error){
+
+console.error("Form submission error:",error);
+
+messageBox.textContent="We couldn't submit your enquiry right now. Please try again or contact us using the WhatsApp button.";
+
+submitBtn.disabled=false;
+submitBtn.textContent="SUBMIT ENQUIRY ↗";
+
+}
+});
+
+// FAQ accordion
+document.querySelectorAll(".faq-q").forEach(button=>{
+button.addEventListener("click",()=>{
+const item=button.parentElement;
+const open=item.classList.contains("active");
+
+document.querySelectorAll(".faq-item").forEach(f=>{
+f.classList.remove("active");
+f.querySelector("span").textContent="+";
+});
+
+if(!open){
+item.classList.add("active");
+button.querySelector("span").textContent="−";
+}
+});
+});
+
+// Current year
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
